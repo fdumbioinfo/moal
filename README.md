@@ -24,8 +24,6 @@ if(!require("curl",quietly=TRUE)){install.packages("curl")}
 # Test omic() workflow : anova and GSEA functional analysis 
 library(moal)
 ??moal::omic
-# create output directory
-if(!dir.exists("1-omic-outputdata")){"1-omic-outputdata" %>% dir.create}
 # data
 # normalized gene expression matrix
 "https://raw.githubusercontent.com/fdumbioinfo/rtools/main/moal-demo/inputdata/GSE65055_datanorm_22_23786.tsv" -> url
@@ -54,7 +52,7 @@ NULL -> paired
 T -> doena
 # output
 "GSE65055" -> dirname
-"1-omic-outputdata" -> path
+"." -> path
 NULL -> sample # NULL to use all data rows
 T -> dohtmlreport
 150 -> dpihtml
