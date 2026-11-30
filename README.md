@@ -24,7 +24,7 @@ if(!require("curl",quietly=TRUE)){install.packages("curl")}
 # Test omic() workflow : anova and GSEA functional analysis 
 library(moal)
 ??moal::omic
-# data
+# input data
 # normalized gene expression matrix
 "https://raw.githubusercontent.com/fdumbioinfo/rtools/main/moal-demo/inputdata/GSE65055_datanorm_22_23786.tsv" -> url
 url %>% curl::curl_download("GSE65055_datanorm_22_23786.tsv",handle=curl::new_handle())
