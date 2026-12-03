@@ -58,8 +58,8 @@ T -> dohtmlreport
 150 -> dpihtml
 # parallel
 T -> dopar
-parallel::detectCores() %>% "/"(2) -> nbcore
-# NULL -> nbcore # for use all core
+parallel::detectCores() %>% "/"(2) -> nbcore # use half of the CPU cores
+# NULL -> nbcore # use all CPU cores
 # omic
 omic(
   # data
@@ -80,8 +80,9 @@ omic(
   dotopnetwork = T, dotopgenesetnetwork = F, dogmtgenesetnetwork = F, 
   # output
   path = path, dirname = dirname, sample = sample,
+  dohtmlreport = dohtmlreport, dpihtml = dpihtml,
   # parallel
-  dopar = dopar, nbcore = nbcore, libloc = NULL, dohtmlreport = dohtmlreport, dpihtml = dpihtml  )
+  dopar = dopar, nbcore = nbcore, libloc = NULL )
 #
 ```
 
