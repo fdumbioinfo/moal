@@ -67,8 +67,7 @@ omic(
   annot = annot, species = species,
   # anova
   model = model, padj = "none", anovafc = "anovafc",
-  # paired = NULL,
-  batch = batch, 
+  paired = paired, batch = batch, 
   # pval and fold-change thresholds: 3 for p0.05 fc > 1.5
   # threshold = c(1, 2, 3, 4, 9, 10, 11, 12),
   dovenn = T, docluster = T, dopattern = T,
