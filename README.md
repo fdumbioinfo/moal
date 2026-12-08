@@ -58,8 +58,7 @@ T -> dohtmlreport
 150 -> dpihtml
 # parallel
 T -> dopar
-parallel::detectCores() %>% "/"(2) -> nbcore # use half of the CPU cores
-# NULL -> nbcore # use all CPU cores
+parallel::detectCores() %>% "-"(1) -> nbcore
 # omic
 omic(
   # data
