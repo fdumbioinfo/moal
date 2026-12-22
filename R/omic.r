@@ -181,7 +181,7 @@
 #' #   path = path, dirname = dirname, sample = sample,
 #' #   dohtmlreport = dohtmlreport, dpihtml = dpihtml,
 #' #   # parallel
-#' #' #   dopar = dopar, nbcore = nbcore, libloc = libloc )
+#' #   dopar = dopar, nbcore = nbcore, libloc = libloc )
 #' # 
 #'
 #' @author Florent Dumont <florent.dumont@universite-paris-saclay.fr>
