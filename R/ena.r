@@ -817,13 +817,13 @@ ena <- function(
                 fgseapval1plot3 %>% colnames
                 fgseapval1plot3 %>% colnames
                 datp %>% dim
-                pdf(NULL)
+                # pdf(NULL)
                 datp %>% enabarplot(datnes=datnes,title=DirName1,subtitle=Omicdataf1 %>% colnames %>% "["(2) %>% gsub("p_","",.)) -> p
                 # NES ranking
                 # output
                 paste(DirName1,"_ena_",colnames(Omicdataf1)[3] %>% gsub("fc_","",.),"_",topena,".pdf",sep="") -> FileName0
                 ggsave(plot=p,filename=file.path(Path0,"ena",FileName0),width=40,height=30,scale=1,units="cm")
-                dev.off()
+                # dev.off()
               }
             }
           }

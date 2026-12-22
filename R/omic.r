@@ -121,21 +121,69 @@
 #' 
 #' @examples
 #' 
-#' # # Test workflow with internal GEO data set GSE65055 
-#' # # and reproduce enrichment results for chromosome cytogenetic bands (doi: 10.1111/cge.12731)
-#' # # loading libraries:
-#' # library(moal);moal::env()
-#' # # loading data:
+#' # library(moal)
+#' # ??moal::omic
+#' # # input data
+#' # # normalized gene expression matrix
 #' # moal:::GSE65055normdata -> dat
+#' # dat %>% output("GSE65055_datanorm_22_23786.tsv")
+#' # "GSE65055_datanorm_22_23786.tsv" %>% input -> dat
+#' # dat %>% str
+#' # #
+#' # # sample information file
 #' # moal:::GSE65055sampledata -> sif
-#' # # Ordering factors for pairwise comparisons which compute contrast p-values and fold-changes.
+#' # sif %>% output("GSE65055_metadata_22.tsv")
+#' # "GSE65055_metadata_22.tsv" %>% input -> sif
+#' # sif %>% head
+#' # sif %>% str
+#' # # Ordering factors levels for fold-changes
 #' # sif$ANEUPLOIDY %>% ordered(c("Control","T13","T18","T21")) -> sif$ANEUPLOIDY
 #' # sif$TISSUE %>% as.factor -> sif$TISSUE
-#' # # annotation
-#' # dat$rowID %>% moal::annot(species= "hs",idtype="GENE",dboutput="ncbi") -> annot
-#' # # omic analysis
-#' # moal::omic(dat,sif,annot,species="hs",model="ANEUPLOIDY",batch="TISSUE",dirname="GSE65055")
-#' 
+#' # # gene annotation
+#' # dat$rowID %>% annotdb(species = "hs", idtype = "GENE", dboutput = "ncbi") -> annot
+#' # annot %>% head
+#' # annot %>% dplyr::select(GeneID,Symbol) -> annot
+#' # annot %>% head
+#' # # anova
+#' # "ANEUPLOIDY" -> model
+#' # NULL -> paired
+#' # "TISSUE" -> batch
+#' # # functional analysis
+#' # "hs" -> species
+#' # T -> doena
+#' # # output
+#' # "GSE65055" -> dirname
+#' # "." -> path
+#' # NULL -> sample # NULL to use all data rows
+#' # T -> dohtmlreport
+#' # 150 -> dpihtml
+#' # # parallel
+#' # T -> dopar
+#' # parallel::detectCores() %>% "-"(1) -> nbcore
+#' # # omic
+#' # omic(
+#' #   # data
+#' #   dat = dat , sif = sif,
+#' #   annot = annot, species = species,
+#' #   # anova
+#' #   model = model, padj = "none", anovafc = "anovafc",
+#' #   paired = paired, batch = batch, 
+#' #   # pval and fold-change thresholds: 3 for p0.05 fc > 1.5
+#' #   # threshold = c(1, 2, 3, 4, 9, 10, 11, 12),
+#' #   dovenn = T, docluster = T, dopattern = T,
+#' #   # plot
+#' #   doheatmap = T, dovolcanoplot = T, dolineplot = T, doboxplotrow = T,
+#' #   # functional analysis doena for GSEA and doenaora for ORA significant feature lists
+#' #   doena = doena, doenaora = F, gmtfiles = NULL,
+#' #   dotopheatmap = T, dotopgenesetheatmap = T, dogmtgenesetheatmap = F, 
+#' #   dotopnetwork = T, dotopgenesetnetwork = F, dogmtgenesetnetwork = F, 
+#' #   # output
+#' #   path = path, dirname = dirname, sample = sample,
+#' #   dohtmlreport = dohtmlreport, dpihtml = dpihtml,
+#' #   # parallel
+#' #' #   dopar = dopar, nbcore = nbcore, libloc = libloc )
+#' # 
+#'
 #' @author Florent Dumont <florent.dumont@universite-paris-saclay.fr>
 #' @importFrom magrittr %>%
 #' @importFrom dplyr select slice inner_join left_join

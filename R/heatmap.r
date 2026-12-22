@@ -13,6 +13,7 @@
 #' @param keysize numeric
 #' @param keycolor character of 3 for low mid high value of the key
 #' @param parmar numeric 4 values for margin sizes
+#' @param paroma numeric 4 values for out margins sizes
 #' @param scale numeric standardize row by defaut and column or none accepted
 #' @details To make a heatmap from a matrix or a data.frame
 #' @return no returned value
@@ -31,9 +32,11 @@ heatmap <- function(
   dat = NULL, factor = NULL , method = "complete" , dendrogram = "both", k = NULL,
   labCol = "" , cexCol = 0.5 , labRow = "" , cexRow = NULL,
   cexlegend = 0.65 , keysize = 0.9, keycolor = c( "darkgreen", "orange" , "darkred"),
-  parmar = c(5,4,5,6), scale = "row")
+  parmar = c(5,4,5,6), paroma = c(0,0,0,0), scale = "row")
 {
-  graphics::par(xpd=T,mar=parmar)
+  # graphics::par(xpd=T,par=parmar)
+  # graphics::par(xpd=T,oma=oma)
+  graphics::par(xpd=F,mar=parmar,oma=paroma)
   if(dendrogram == "both")
   {
     dat %>% hc(factor=factor,doplot=F,method=method) -> coldend
