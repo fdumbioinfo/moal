@@ -27,116 +27,152 @@ import(moalstringdbss)
 importFrom(Rgraphviz,plot)
 importFrom(broom,tidy)
 importFrom(colourvalues,colour_values)
-importFrom(dendextend,cutree)
-importFrom(dendextend,get_leaves_branches_col)
-importFrom(dendextend,rotate)
-importFrom(dendextend,set)
-importFrom(doParallel,registerDoParallel)
-importFrom(doParallel,stopImplicitCluster)
-importFrom(dplyr,arrange)
-importFrom(dplyr,contains)
-importFrom(dplyr,desc)
-importFrom(dplyr,filter)
-importFrom(dplyr,full_join)
-importFrom(dplyr,group_by)
-importFrom(dplyr,inner_join)
-importFrom(dplyr,last_col)
-importFrom(dplyr,left_join)
-importFrom(dplyr,mutate)
-importFrom(dplyr,select)
-importFrom(dplyr,slice)
-importFrom(edgeR,DGEList)
-importFrom(edgeR,calcNormFactors)
-importFrom(edgeR,normLibSizes)
+importFrom(dendextend,
+  cutree,
+  get_leaves_branches_col,
+  rotate,
+  set
+)
+importFrom(doParallel,
+  registerDoParallel,
+  stopImplicitCluster
+)
+importFrom(dplyr,
+  arrange,
+  contains,
+  desc,
+  filter,
+  full_join,
+  group_by,
+  inner_join,
+  last_col,
+  left_join,
+  mutate,
+  select,
+  slice
+)
+importFrom(edgeR,
+  DGEList,
+  calcNormFactors,
+  normLibSizes
+)
 importFrom(fgsea,fgsea)
 importFrom(forcats,fct_reorder)
-importFrom(foreach,"%:%")
-importFrom(foreach,"%do%")
-importFrom(foreach,"%dopar%")
-importFrom(foreach,foreach)
-importFrom(ggforce,geom_circle)
-importFrom(ggforce,geom_ellipse)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,annotate)
-importFrom(ggplot2,coord_fixed)
-importFrom(ggplot2,element_text)
-importFrom(ggplot2,geom_boxplot)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,ggsave)
-importFrom(ggplot2,ggtitle)
-importFrom(ggplot2,guides)
-importFrom(ggplot2,labs)
-importFrom(ggplot2,scale_colour_manual)
-importFrom(ggplot2,scale_fill_manual)
-importFrom(ggplot2,theme)
-importFrom(ggplot2,theme_void)
-importFrom(ggplot2,ylim)
-importFrom(ggpubr,ggboxplot)
-importFrom(ggpubr,stat_compare_means)
-importFrom(ggrepel,geom_label_repel)
-importFrom(ggrepel,geom_text_repel)
-importFrom(gplots,colorpanel)
-importFrom(gplots,heatmap.2)
-importFrom(gplots,venn)
-importFrom(grDevices,colorRamp)
-importFrom(grDevices,dev.off)
-importFrom(grDevices,graphics.off)
-importFrom(grDevices,pdf)
-importFrom(graphics,abline)
-importFrom(graphics,boxplot)
-importFrom(graphics,hist)
-importFrom(graphics,legend)
-importFrom(graphics,par)
-importFrom(graphics,text)
-importFrom(graphics,title)
-importFrom(gridExtra,grid.arrange)
-importFrom(gridExtra,marrangeGrob)
+importFrom(foreach,
+  "%:%",
+  "%do%",
+  "%dopar%",
+  foreach
+)
+importFrom(ggforce,
+  geom_circle,
+  geom_ellipse
+)
+importFrom(ggplot2,
+  aes,
+  annotate,
+  coord_fixed,
+  element_text,
+  geom_boxplot,
+  ggplot,
+  ggsave,
+  ggtitle,
+  guides,
+  labs,
+  scale_colour_manual,
+  scale_fill_manual,
+  theme,
+  theme_void,
+  ylim
+)
+importFrom(ggpubr,
+  ggboxplot,
+  stat_compare_means
+)
+importFrom(ggrepel,
+  geom_label_repel,
+  geom_text_repel
+)
+importFrom(gplots,
+  colorpanel,
+  heatmap.2,
+  venn
+)
+importFrom(grDevices,
+  colorRamp,
+  dev.off,
+  graphics.off,
+  pdf
+)
+importFrom(graphics,
+  abline,
+  boxplot,
+  hist,
+  legend,
+  par,
+  text,
+  title
+)
+importFrom(gridExtra,
+  grid.arrange,
+  marrangeGrob
+)
 importFrom(htmltools,htmlEscape)
-importFrom(igraph,V)
-importFrom(igraph,degree)
-importFrom(igraph,graph_from_data_frame)
-importFrom(igraph,layout_as_tree)
-importFrom(igraph,layout_in_circle)
-importFrom(igraph,layout_on_grid)
-importFrom(igraph,layout_on_sphere)
-importFrom(igraph,layout_with_dh)
-importFrom(igraph,layout_with_fr)
-importFrom(limma,normalizeBetweenArrays)
-importFrom(limma,removeBatchEffect)
-importFrom(limma,voom)
+importFrom(igraph,
+  V,
+  degree,
+  graph_from_data_frame,
+  layout_as_tree,
+  layout_in_circle,
+  layout_on_grid,
+  layout_on_sphere,
+  layout_with_dh,
+  layout_with_fr
+)
+importFrom(limma,
+  normalizeBetweenArrays,
+  removeBatchEffect,
+  voom
+)
 importFrom(magrittr,"%>%")
-importFrom(parallel,clusterCall)
-importFrom(parallel,detectCores)
-importFrom(parallel,makeCluster)
-importFrom(parallel,stopCluster)
+importFrom(parallel,
+  clusterCall,
+  detectCores,
+  makeCluster,
+  stopCluster
+)
 importFrom(pdftools,pdf_convert)
 importFrom(plyr,ddply)
 importFrom(quarto,quarto_render)
 importFrom(rlang,.data)
 importFrom(scales,percent)
-importFrom(stats,TukeyHSD)
-importFrom(stats,aggregate)
-importFrom(stats,aov)
-importFrom(stats,as.dendrogram)
-importFrom(stats,as.dist)
-importFrom(stats,as.formula)
-importFrom(stats,cor)
-importFrom(stats,fisher.test)
-importFrom(stats,hclust)
-importFrom(stats,lm)
-importFrom(stats,median)
-importFrom(stats,model.matrix)
-importFrom(stats,p.adjust)
-importFrom(stats,prcomp)
-importFrom(stats,qt)
-importFrom(stats,quantile)
-importFrom(stats,reorder)
-importFrom(stats,rnorm)
-importFrom(stats,sd)
-importFrom(stats,setNames)
+importFrom(stats,
+  TukeyHSD,
+  aggregate,
+  aov,
+  as.dendrogram,
+  as.dist,
+  as.formula,
+  cor,
+  fisher.test,
+  hclust,
+  lm,
+  median,
+  model.matrix,
+  p.adjust,
+  prcomp,
+  qt,
+  quantile,
+  reorder,
+  rnorm,
+  sd,
+  setNames
+)
 importFrom(tidyselect,all_of)
-importFrom(utils,combn)
-importFrom(utils,packageVersion)
-importFrom(utils,read.table)
-importFrom(utils,stack)
-importFrom(utils,write.table)
+importFrom(utils,
+  combn,
+  packageVersion,
+  read.table,
+  stack,
+  write.table
+)

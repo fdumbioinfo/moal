@@ -18,6 +18,7 @@ heatmap(
   keysize = 0.9,
   keycolor = c("darkgreen", "orange", "darkred"),
   parmar = c(5, 4, 5, 6),
+  paroma = c(0, 0, 0, 0),
   scale = "row"
 )
 }
@@ -47,6 +48,8 @@ heatmap(
 \item{keycolor}{character of 3 for low mid high value of the key}
 
 \item{parmar}{numeric 4 values for margin sizes}
+
+\item{paroma}{numeric 4 values for out margins sizes}
 
 \item{scale}{numeric standardize row by defaut and column or none accepted}
 }
