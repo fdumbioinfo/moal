@@ -1,62 +1,28 @@
 Package: moal
 Title: Multi Omic Analysis at Lab
-Version: 1.2.4
+Version: 1.2.5
 Authors@R: 
     person("Florent", "Dumont", , "florent.dumont@universite-paris-saclay.fr", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-4439-5070"))
 Description: Multi Omic Analysis at Lab.
 License: GPL-3
-Depends: 
-    foreach,
-    ggplot2,
-    igraph,
-    magrittr,
-    dplyr,
-    R (>= 4.3)
-Imports: 
-    broom,
-    colourvalues,
-    dendextend,
-    doParallel,
-    edgeR,
-    fgsea,
-    forcats,
-    ggforce,
-    ggpubr,
-    ggrepel,
-    gplots,
-    graphics,
-    grDevices,
-    gridExtra,
-    htmltools,
-    limma,
-    magick,
-    moalannotensg,
-    moalannotensp,
-    moalannotenst,
-    moalannotgene,
-    moalstringdbdr,
-    moalstringdbhs,
-    moalstringdbmm,
-    moalstringdboa,
-    moalstringdbrn,
-    moalstringdbss,
-    parallel,
-    pdftools,
-    plyr,
-    quarto,
-    Rgraphviz,
-    rlang,
-    scales,
-    stats,
-    stringr,
-    tidyselect,
-    utils
-Suggests: 
-    knitr,
-    rmarkdown
-VignetteBuilder: 
-    knitr
+Depends: dplyr, foreach, ggplot2, igraph, magrittr, R (>= 4.6)
+Imports: broom, colourvalues, dendextend, doParallel, edgeR, fgsea,
+        forcats, ggforce, ggpubr, ggrepel, gplots, graphics, grDevices,
+        gridExtra, htmltools, limma, magick, moalannotensg,
+        moalannotensp, moalannotenst, moalannotgene, moalstringdbbt,
+        moalstringdbce, moalstringdbdm, moalstringdbdr, moalstringdbgg,
+        moalstringdbhs, moalstringdbmm, moalstringdboa, moalstringdbpt,
+        moalstringdbrn, moalstringdbss, moalstringdbxt, parallel,
+        pdftools, plyr, quarto, Rgraphviz, rlang, scales, stats,
+        stringr, tidyselect, utils
+Suggests: knitr, rmarkdown
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-Config/roxygen2/version: 8.1.2
+NeedsCompilation: no
+Packaged: 2026-12-27 21:23:19 UTC; fdumont
+Author: Florent Dumont [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-4439-5070>)
+Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
