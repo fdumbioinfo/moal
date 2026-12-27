@@ -30,9 +30,15 @@
 #' @import moalstringdbhs
 #' @import moalstringdbmm
 #' @import moalstringdbrn
-#' @import moalstringdbdr
 #' @import moalstringdbss
+#' @import moalstringdbpt
+#' @import moalstringdbbt
 #' @import moalstringdboa
+#' @import moalstringdbdr
+#' @import moalstringdbgg
+#' @import moalstringdbxt
+#' @import moalstringdbdm
+#' @import moalstringdbce
 #' @noRd
 network <- function(
     nodelist = NULL, foldchange = NULL, pval = NULL, species = NULL, layout = 1, seed = 1234567,
