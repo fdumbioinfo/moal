@@ -78,9 +78,15 @@ network <- function(
       if( Species0[1] == "hs" ){ moalstringdbhs::stringdbhs -> EdgeList0 }
       if( Species0[1] == "mm" ){ moalstringdbmm::stringdbmm -> EdgeList0 }
       if( Species0[1] == "rn" ){ moalstringdbrn::stringdbrn -> EdgeList0 }
-      if( Species0[1] == "dr" ){ moalstringdbdr::stringdbdr -> EdgeList0 }
       if( Species0[1] == "ss" ){ moalstringdbss::stringdbss -> EdgeList0 }
+      if( Species0[1] == "pt" ){ moalstringdbpt::stringdbpt -> EdgeList0 }
+      if( Species0[1] == "bt" ){ moalstringdbbt::stringdbbt -> EdgeList0 }
       if( Species0[1] == "oa" ){ moalstringdboa::stringdboa -> EdgeList0 }
+      if( Species0[1] == "dr" ){ moalstringdbdr::stringdbdr -> EdgeList0 }
+      if( Species0[1] == "gg" ){ moalstringdbgg::stringdbgg -> EdgeList0 }
+      if( Species0[1] == "xt" ){ moalstringdbxt::stringdbxt -> EdgeList0 }
+      if( Species0[1] == "dm" ){ moalstringdbdm::stringdbdm -> EdgeList0 }
+      if( Species0[1] == "ce" ){ moalstringdbce::stringdbce -> EdgeList0 }
       # Edges
       NodeList3 %>% dplyr::inner_join(EdgeList0, by =c("ENSPID"="NodeA")) %>% setNames(c("NodeA","SymbolA","NodeB","CombinedScore")) -> EdgeList1
       # Direct connection filtering
