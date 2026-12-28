@@ -19,7 +19,6 @@ Workflow summary:
 #
 # Install moal
 if(!require("moal",quietly=TRUE)){source("https://raw.githubusercontent.com/fdumbioinfo/rtools/main/moal-demo/0-moal-install-r-universe.r")}
-if(!require("curl",quietly=TRUE)){install.packages("curl")}
 #
 # Test omic() workflow : anova and GSEA functional analysis 
 library(moal)
