@@ -13,8 +13,8 @@ Workflow summary:
 ```r
 # -----
 # Paris-Saclay - GPL3 - https://github.com/fdumbioinfo/moal
-# title: 1 - moal omic() demo
-# date: 10-10-2026
+# 1 - moal omic() demo
+# 28-12-2026
 # -----
 #
 # Install moal
