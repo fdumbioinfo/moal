@@ -59,6 +59,7 @@ T -> dohtmlreport
 # parallel
 T -> dopar
 parallel::detectCores() %>% "-"(1) -> nbcore
+NULL -> libloc
 # omic
 omic(
   # data
@@ -80,7 +81,7 @@ omic(
   path = path, dirname = dirname, sample = sample,
   dohtmlreport = dohtmlreport, dpihtml = dpihtml,
   # parallel
-  dopar = dopar, nbcore = nbcore, libloc = NULL )
+  dopar = dopar, nbcore = nbcore, libloc = libloc )
 #
 ```
 
