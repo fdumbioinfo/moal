@@ -26,13 +26,13 @@ library(moal)
 ??moal::omic
 # input data
 # normalized gene expression matrix
-"https://raw.githubusercontent.com/fdumbioinfo/rtools/main/moal-demo/inputdata/GSE65055_datanorm_22_23786.tsv" -> url
-url %>% curl::curl_download("GSE65055_datanorm_22_23786.tsv",handle=curl::new_handle())
+moal:::GSE65055normdata -> dat
+dat %>% output("GSE65055_datanorm_22_23786.tsv")
 "GSE65055_datanorm_22_23786.tsv" %>% input -> dat
 dat %>% head
 # sample information file
-"https://raw.githubusercontent.com/fdumbioinfo/rtools/main/moal-demo/inputdata/GSE65055_metadata_22.tsv" -> url
-url %>% curl::curl_download("GSE65055_metadata_22.tsv",handle=curl::new_handle())
+moal:::GSE65055sampledata -> sif
+sif %>% output("GSE65055_metadata_22.tsv")
 "GSE65055_metadata_22.tsv" %>% input -> sif
 sif %>% head
 # Ordering factors levels for fold-changes
