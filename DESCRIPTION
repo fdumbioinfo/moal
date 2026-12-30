@@ -6,23 +6,63 @@ Authors@R:
            comment = c(ORCID = "0000-0002-4439-5070"))
 Description: Multi Omic Analysis at Lab.
 License: GPL-3
-Depends: dplyr, foreach, ggplot2, igraph, magrittr, R (>= 4.5)
-Imports: broom, colourvalues, dendextend, doParallel, edgeR, fgsea,
-        forcats, ggforce, ggpubr, ggrepel, gplots, graphics, grDevices,
-        gridExtra, htmltools, limma, magick, moalannotensg,
-        moalannotensp, moalannotenst, moalannotgene, moalstringdbbt,
-        moalstringdbce, moalstringdbdm, moalstringdbdr, moalstringdbgg,
-        moalstringdbhs, moalstringdbmm, moalstringdboa, moalstringdbpt,
-        moalstringdbrn, moalstringdbss, moalstringdbxt, parallel,
-        pdftools, plyr, quarto, Rgraphviz, rlang, scales, stats,
-        stringr, tidyselect, utils
-Suggests: knitr, rmarkdown
-VignetteBuilder: knitr
+Depends: 
+    dplyr,
+    foreach,
+    ggplot2,
+    igraph,
+    magrittr,
+    R (>= 4.5)
+Imports: 
+    broom,
+    colourvalues,
+    dendextend,
+    doParallel,
+    edgeR,
+    fgsea,
+    forcats,
+    ggforce,
+    ggpubr,
+    ggrepel,
+    gplots,
+    graphics,
+    grDevices,
+    gridExtra,
+    htmltools,
+    limma,
+    magick,
+    moalannotensg,
+    moalannotensp,
+    moalannotenst,
+    moalannotgene,
+    moalstringdbbt,
+    moalstringdbce,
+    moalstringdbdm,
+    moalstringdbdr,
+    moalstringdbgg,
+    moalstringdbhs,
+    moalstringdbmm,
+    moalstringdboa,
+    moalstringdbpt,
+    moalstringdbrn,
+    moalstringdbss,
+    moalstringdbxt,
+    parallel,
+    pdftools,
+    plyr,
+    quarto,
+    Rgraphviz,
+    rlang,
+    scales,
+    stats,
+    stringr,
+    tidyselect,
+    utils
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: 
+    knitr
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-NeedsCompilation: no
-Packaged: 2026-12-30 01:26:31 UTC; fdumont
-Author: Florent Dumont [aut, cre] (ORCID:
-    <https://orcid.org/0000-0002-4439-5070>)
-Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
