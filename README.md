@@ -102,6 +102,13 @@ Zenodo repository: https://zenodo.org/records/15309968
 
 Release updates:
 
+1.2.5
+
+Update annotation packages.
+
+Functional analysis and interaction networks for 12 species: hs,mm,rn,ss,pt,bt,oa,dr,gg,xt,dm,ce.
+
+
 1.2.4
 
 Add html report using quarto markdown to improve navigation through the tree structure, search and plot visualization on a larger scale  
