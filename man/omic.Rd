@@ -213,17 +213,19 @@ Omic function workflow description:
 See help("omic") section to test workflow with internal GEO data set GSE65055 and reproduce enrichment results for chromosome cytogenetic bands (doi: 10.1111/cge.12731)
 }
 \details{
-Use moal::env() to load required libraries before moal::omic() (see example)
+Use input() to import data (tsv or csv with sep = ",")
 
-Use input() function to import and analyse your own data starting from tsv file (or csv with sep = ",")
+Functional analysis:
+\itemize{
+\item automatic with NCBI or ensembl gene ID in dat first column.
+\item add annotation table with datID in first column and a Symbol column
+}
 
-dat must have one IDs columns in the same order than annotations.
+Use annotdb() function to annotate Symbol, NCBI or Ensembl ID.
 
-Use annot() function for annotation with Symbol, NCBI, Ensembl IDs.
+sif must contains column with group corresponding to anova factor analysis.
 
-sif must contains column with description sample corresponding to anova factor analysis.
-
-sif rows must have the same number of samples in the same order that in the dat table.
+sif rows must have the same number of samples in the same order that in the dat table column.
 
 Experimental design examples for model parameters:
 \itemize{
@@ -238,13 +240,9 @@ Experimental design examples for model parameters:
 
 For paired, batch and nested design, remove batch effect from limma package are used to calculate fold-change
 
-Use dopar = 2 to decrease computing resources.
-
 Use sample for random subset analysis.
 
 To see complete threshold list: moal:::thresholdlist \%>\% lapply("[",c(1,2)) \%>\% unlist \%>\% matrix(ncol=2,byrow = T) \%>\% data.frame \%>\% setNames(c("pval","fc"))
-
-Annotation updates: 22-04-2025 for gene and ensembl, MSigDB 2024.1.Hs, StringDB 12.0
 }
 \examples{
 
