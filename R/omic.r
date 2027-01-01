@@ -111,7 +111,7 @@
 #' 
 #' For paired, batch and nested design, remove batch effect from limma package are used to calculate fold-change
 #'  
-#' Use sample for random subset analysis.
+#' Use sample = 500 for random subset analysis.
 #' 
 #' To see complete threshold list: moal:::thresholdlist %>% lapply("[",c(1,2)) %>% unlist %>% matrix(ncol=2,byrow = T) %>% data.frame %>% setNames(c("pval","fc"))
 #' 

@@ -10,7 +10,7 @@
 #' @return data.frame
 #' @examples
 #' # not run
-#' # annot(Symbol)
+#' # annotdb(Symbol)
 #' @author Florent Dumont <florent.dumont@universite-paris-saclay.fr>
 #' @importFrom magrittr %>%
 #' @importFrom dplyr group_by left_join slice select inner_join
@@ -26,7 +26,6 @@ annotdb <- function( symbollist = NULL, species = NULL, ortholog = F, dboutput =
   GeneDb0 <- NULL ; ens0 <- NULL
   #
   # check NA, "", " "
-  #
   symbollist0 %>% is.na %>% which -> sel
   if( length(sel)>0 ){ symbollist0 %>% replace( sel, paste("row",sel,sep="") ) %>% as.character -> symbollist0 }
   symbollist0 %>% "=="(.,"") %>% which -> sel
@@ -35,7 +34,6 @@ annotdb <- function( symbollist = NULL, species = NULL, ortholog = F, dboutput =
   if( length(sel)>0 ){ symbollist0 %>% replace( sel, paste("row",sel,sep="") ) %>% as.character -> symbollist0 }
   #
   # ID check
-  #
   if( !is.null(idtype) ){ idtype -> IdType }
   if( is.null(idtype) )
   {
@@ -59,7 +57,6 @@ annotdb <- function( symbollist = NULL, species = NULL, ortholog = F, dboutput =
   }
   if(ortholog){ IdType <- "ORTHO"}
   # species check
-  # ifelse( is.null(species), orthoinfo[[6]] -> Species0, orthoinfo %>% sapply("[[",1) %>% grep(species,.) %>% "[["(orthoinfo,.) -> Species0 )
   ifelse(is.null(species),orthoinfo %>% lapply("[",1) %>% unlist %>% "=="("hs") %>% which %>% orthoinfo[[.]] -> Species0,orthoinfo %>% sapply("[[",1) %>% grep(species,.) %>% "[["(orthoinfo,.) -> Species0 )
   #
   # NCBI GENE
