@@ -210,7 +210,7 @@ Omic function workflow description:
 \item Functional analysis: MSigDB enrichment analysis and STRINGDB interaction network
 }
 
-See help("omic") section to test workflow with internal GEO data set GSE65055 and reproduce enrichment results for chromosome cytogenetic bands (doi: 10.1111/cge.12731)
+See help("omic") section to test workflow with internal GEO data set GSE65055 and reproduce enrichment results for chromosomes (doi: 10.1111/cge.12731)
 }
 \details{
 Use input() to import data (tsv or csv with sep = ",")
@@ -238,9 +238,7 @@ Experimental design examples for model parameters:
 \item 3-ways or 4-ways anova (without interaction): model = "PHENOTYPE+TREATMENT+AGE"
 }
 
-For paired, batch and nested design, remove batch effect from limma package are used to calculate fold-change
-
-Use sample for random subset analysis.
+Use sample = 500 for random subset analysis.
 
 To see complete threshold list: moal:::thresholdlist \%>\% lapply("[",c(1,2)) \%>\% unlist \%>\% matrix(ncol=2,byrow = T) \%>\% data.frame \%>\% setNames(c("pval","fc"))
 }

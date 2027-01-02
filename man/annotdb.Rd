@@ -34,7 +34,7 @@ Use moal:::orthoinfo to see complete species list
 }
 \examples{
 # not run
-# annot(Symbol)
+# annotdb(Symbol)
 }
 \author{
 Florent Dumont \href{mailto:florent.dumont@universite-paris-saclay.fr}{florent.dumont@universite-paris-saclay.fr}
