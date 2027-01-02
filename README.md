@@ -12,9 +12,9 @@ Workflow summary:
 
 ```r
 # -----
-# Paris-Saclay - GPL3 - https://github.com/fdumbioinfo/moal
+# Paris-Saclay University - UMS IPSIT - https://github.com/fdumbioinfo/moal
 # 1 - moal omic() demo
-# 28-12-2026
+# 02-02-2027 | GPL-3 | R (>= 4.5)
 # -----
 #
 # Install moal
